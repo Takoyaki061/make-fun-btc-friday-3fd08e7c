@@ -7,6 +7,8 @@ LINE = (
 
 
 def main():
+    # Gate is 1-160 UTF-8 characters; the call above is 144.
+    assert 1 <= len(LINE) <= 160
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(LINE)
